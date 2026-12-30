@@ -5,14 +5,21 @@ payload:
   #    path: "/etc/openclash/rule_provider/--.yaml"
   #    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/--.yaml
   #    interval: 86400
-  - DOMAIN-SUFFIX,sis001.com
-  - DOMAIN-SUFFIX,sexinsex.net
-  - DOMAIN-SUFFIX,manhuagui.com
-  - DOMAIN-SUFFIX,uukanshu.com
+  # Useful Website
+  - DOMAIN-SUFFIX,notion.com
+  - DOMAIN-SUFFIX,notion.so
+  - DOMAIN-SUFFIX,gov.tw
+  - DOMAIN-SUFFIX,github.com
+  # News
   - DOMAIN-SUFFIX,nextapple.com
   - DOMAIN-SUFFIX,nextapple.tw
   - DOMAIN-KEYWORD,nextapple
   - DOMAIN-SUFFIX,udn.com  
+  # porn
+  - DOMAIN-SUFFIX,sis001.com
+  - DOMAIN-SUFFIX,sexinsex.net
+  - DOMAIN-SUFFIX,manhuagui.com
+  - DOMAIN-SUFFIX,uukanshu.com
   - DOMAIN-SUFFIX,jav777.xyz
   - DOMAIN-SUFFIX,520cc.cc
   - DOMAIN-KEYWORD,wuqimh
@@ -29,7 +36,6 @@ payload:
   - DOMAIN-SUFFIX,pttime.org
   - DOMAIN-SUFFIX,zhujiceping.com
   - DOMAIN-SUFFIX,epicgames.com
-  - DOMAIN-SUFFIX,gov.tw
   - DOMAIN-SUFFIX,t66y.com
   - DOMAIN-SUFFIX,idmzj.com
   - DOMAIN-KEYWORD,wuqimanga
@@ -40,8 +46,7 @@ payload:
   - DOMAIN-SUFFIX,dmzj.com
   - DOMAIN-SUFFIX,api.cloudflare.com
   - DOMAIN-SUFFIX,hub.docker.com
-  - DOMAIN-SUFFIX,picacomic.com
-  - DOMAIN-SUFFIX,notion.so  
+  - DOMAIN-SUFFIX,picacomic.com  
   - DOMAIN-SUFFIX,jav321.com
   - DOMAIN-SUFFIX,faleno.jp
   - DOMAIN-SUFFIX,arzon.jp
@@ -50,7 +55,6 @@ payload:
   - DOMAIN-SUFFIX,chiba-f.net  
   # MetaTube - Actor Providers
   - DOMAIN-SUFFIX,av-league.com
-  - DOMAIN-SUFFIX,github.com
 
   # MetaTube - Movie Providers
   - DOMAIN-SUFFIX,10musume.com
