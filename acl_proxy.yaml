@@ -17,6 +17,8 @@ payload:
   - DOMAIN-SUFFIX,udn.com
   - DOMAIN-SUFFIX,clickme.net
   - DOMAIN-SUFFIX,technews.tw
+  # comic
+  - DOMAIN-SUFFIX,rouman5.com  
   # porn
   - DOMAIN-SUFFIX,sis001.com
   - DOMAIN-SUFFIX,sexinsex.net
